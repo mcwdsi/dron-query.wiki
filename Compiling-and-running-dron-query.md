@@ -1,6 +1,6 @@
 1. Make sure Java is installed.  
  - if Java is not installed, make sure Homebrew is installed, then type "brew install java" at the command line
-  - if Homebrew is not installed, follow the directions here to install Homebrew: http://brew.sh/, then install Maven
+  - if Homebrew is not installed, follow the directions here to install Homebrew: http://brew.sh/, then install Java
 
 2. Make sure Maven is installed.
  - if Maven is not installed, then type "brew install maven" at the command line
