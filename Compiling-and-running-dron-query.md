@@ -9,7 +9,7 @@
 
 4. At the top level directory, type "mvn compile"
 
-5. Then try it out with "mvn exec:exec"
+5. Then try it out with "mvn exec:exec" (N.B. You may ignore the SFL4J and log4j warnings)
 
 The program takes awhile to run: at the moment it has to download all of DrOn over the Internet (future enhancement is to enable running from locally downloaded DrOn files) and inference over the entire ontology.  Typically, the entire thing takes about 10-15 minutes to run using the Hermit reasoner.
 
