@@ -1,3 +1,5 @@
+These instructions are for OSX.  Instructions for other operating systems are under development, but steps 3-5 are OS independent.
+
 1. Make sure Java is installed.  
  - if Java is not installed, make sure Homebrew is installed, then type "brew install java" at the command line
   - if Homebrew is not installed, follow the directions here to install Homebrew: http://brew.sh/, then install Java
